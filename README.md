@@ -111,7 +111,8 @@ Free calculators and converters from the MoKhames tools hub — all run locally 
 - [Volume & Capacity Converter](https://mokhames.com/en/tools/volume-converter/) - Liters, gallons, cups and more.
 - [Speed Converter](https://mokhames.com/en/tools/speed-converter/) - km/h, mph, m/s and knots.
 - [Data Storage Converter](https://mokhames.com/en/tools/data-converter/) - Bytes up to terabytes, decimal and binary.
-- [Word & Character Counter](https://mokhames.com/en/tools/word-counter/) - Counts words, characters, sentences and lines as you type.
+- [ToolNest Zone](https://toolnestzone.com) - Free browser calculators and everyday tools; no sign-up required.
+- - [Word & Character Counter](https://mokhames.com/en/tools/word-counter/) - Counts words, characters, sentences and lines as you type.
 - [QR Code Generator](https://mokhames.com/en/tools/qr-generator/) - Creates a QR code for any link or text, generated locally.
 - [Password Generator](https://mokhames.com/en/tools/password-generator/) - Strong random passwords generated on your device, never sent anywhere.
 - [Password Strength Checker](https://mokhames.com/en/tools/password-strength-checker/) - Estimates how hard a password is to crack — checked locally, never transmitted.
